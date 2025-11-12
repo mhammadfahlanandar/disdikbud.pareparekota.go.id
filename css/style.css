@@ -1,0 +1,230 @@
+/* ====== GLOBAL STYLE ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8faff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+/* Tambahkan ini agar semua konten tidak tertutup navbar */
+main, section, .container, .content-section {
+  padding-top: 90px; /* ✅ Sesuaikan tinggi navbar */
+}
+
+/* Jika halaman punya hero besar (seperti index), kasih jarak lebih */
+.hero {
+  margin-top: 70px; /* ✅ Gantinya padding-top di body */
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  background-color: #0056b3 !important;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1050;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+  width: 45px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+.logo:hover {
+  transform: scale(1.1);
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  margin-right: 12px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #ffd700 !important;
+  transform: translateY(-1px);
+}
+
+.dropdown-menu {
+  background-color: #fff;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+.dropdown-item {
+  color: #333;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+.dropdown-item:hover {
+  background-color: #004aad;
+  color: #fff;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  background: linear-gradient(rgba(0, 73, 173, 0.65), rgba(0, 73, 173, 0.65)), 
+              url('../img/parepare-bg.jpg') center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #f1f1f1;
+}
+
+.hero .btn {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.hero .btn:hover {
+  background-color: #ffd700;
+  color: #003366;
+}
+
+/* ====== LAYANAN UNGGULAN ====== */
+.layanan-section .card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.layanan-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.layanan-section i {
+  transition: transform 0.3s ease;
+}
+.layanan-section .card:hover i {
+  transform: scale(1.1);
+}
+
+/* ====== BERITA TERKINI ====== */
+#berita .card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#berita .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+#berita img {
+  height: 200px;
+  object-fit: cover;
+}
+#berita .btn {
+  border-radius: 30px;
+}
+
+/* === STATISTIK SECTION === */
+.statistik-section {
+  background: linear-gradient(135deg, #007bff 0%, #e3f2fd 100%);
+  color: #fff;
+  padding: 80px 0;
+}
+
+.statistik-section h2 {
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.statistik-section .card {
+  border: none;
+  border-radius: 12px;
+  background-color: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.statistik-section .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.statistik-section .card-body {
+  color: #004aad;
+}
+
+.statistik-section .card-body i {
+  color: #007bff;
+}
+
+.statistik-section .card-body h3 {
+  font-weight: 700;
+  color: #004aad;
+}
+
+.statistik-section .card-body p {
+  font-weight: 500;
+  color: #333;
+}
+
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #004aad;
+  color: #fff;
+  padding: 40px 0 20px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+footer a {
+  color: #ffd700;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 991px) {
+  .navbar-brand {
+    font-size: 0.95rem;
+  }
+  .logo {
+    width: 38px;
+  }
+  .navbar-nav .nav-link {
+    text-align: center;
+    padding: 10px 0;
+  }
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    height: 75vh;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  .hero p {
+    font-size: 0.95rem;
+  }
+}

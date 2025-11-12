@@ -1,0 +1,127 @@
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8faff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  padding-top: 80px !important;
+}
+
+/* ===== MAIN ===== */
+main {
+  padding-top: 10px;
+  padding-bottom: 40px;
+}
+
+h2 {
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 600;
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+p.text-muted {
+  margin-bottom: 25px !important;
+  font-size: 0.95rem;
+}
+
+/* ===== CARD ===== */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+.card-img-top {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* ===== BODY ===== */
+.card-body {
+  padding: 15px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* ===== TITLE ===== */
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #004aad;
+  margin-bottom: 6px; /* jarak ke teks di bawah lebih rapat */
+  line-height: 1.2;
+}
+
+/* ===== TEXT ===== */
+.card-text {
+  font-size: 0.93rem;
+  color: #444;
+  text-align: justify;
+  line-height: 1.45;
+  margin-bottom: 8px;
+  white-space: pre-line;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  transition: all 0.4s ease;
+}
+
+.card-text.expanded {
+  -webkit-line-clamp: unset;
+}
+
+/* paragraf di dalam teks lebih rapat */
+.card-text p {
+  margin-bottom: 4px;
+}
+
+.card-text strong {
+  color: #004aad;
+}
+
+/* ===== BUTTON ===== */
+.read-more-btn {
+  background-color: #004aad;
+  color: #fff;
+  border: none;
+  font-size: 0.82rem;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  align-self: flex-start;
+}
+
+.read-more-btn:hover {
+  background-color: #003380;
+  transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 180px;
+  }
+  .card-title {
+    font-size: 1rem;
+  }
+  .card-text {
+    font-size: 0.9rem;
+  }
+}

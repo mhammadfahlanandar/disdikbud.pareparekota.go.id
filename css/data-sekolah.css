@@ -1,0 +1,126 @@
+/* ==================== FIX UNTUK NAVBAR ==================== */
+body {
+  padding-top: 95px; /* ruang agar konten tidak tertutup navbar fixed-top */
+  background-color: #f5f7fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* ==================== CONTAINER UTAMA ==================== */
+main.container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* ==================== JUDUL & SUBJUDUL ==================== */
+h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+p.text-muted {
+  font-size: 15px;
+}
+
+/* ==================== INPUT & FILTER ==================== */
+#searchBox,
+#statusFilter,
+#kecFilter {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  transition: all 0.25s ease;
+  font-size: 14px;
+}
+
+#searchBox:focus,
+#statusFilter:focus,
+#kecFilter:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.35);
+  transform: scale(1.02);
+}
+
+/* Tombol Reset */
+#resetBtn {
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+#resetBtn:hover {
+  transform: scale(1.05);
+  background-color: #f8f9fa;
+}
+
+/* ==================== TABEL ==================== */
+.table {
+  background: #fdfdfd;
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+thead.table-primary {
+  background: #0059b3 !important;
+  color: #fff !important;
+}
+
+.table th,
+.table td {
+  vertical-align: middle !important;
+  padding: 10px 8px;
+}
+
+/* Hover lembut */
+.table tbody tr:hover {
+  background: #e9f3ff;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+/* ==================== TOMBOL LINK GOOGLE MAPS ==================== */
+.table .btn-outline-primary {
+  border-radius: 50%;
+  padding: 5px 8px;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+.table .btn-outline-primary:hover {
+  background-color: #0059b3;
+  color: white;
+}
+
+/* ==================== RESPONSIVE FIX ==================== */
+@media (max-width: 992px) {
+  body {
+    padding-top: 80px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  main.container {
+    padding: 15px;
+  }
+
+  #searchBox,
+  #statusFilter,
+  #kecFilter {
+    font-size: 13px;
+  }
+
+  .table {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  #resetBtn {
+    width: 100%;
+  }
+}
