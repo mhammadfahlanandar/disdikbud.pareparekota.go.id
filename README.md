@@ -16,3 +16,4 @@ Website resmi untuk Dinas Pendidikan dan Kebudayaan Kota Parepare, menyajikan in
 - PHP, MySQL
 - HTML, CSS, JavaScript
 - XAMPP
+"# disdikbud.pareparekota.go.id" 
